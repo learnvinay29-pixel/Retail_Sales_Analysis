@@ -1,0 +1,6 @@
+SELECT TOP 10
+	Product_Name,
+	ROUND(SUM(Sales),2) TOTAL_SALES
+FROM silver.Orders
+GROUP BY Product_Name
+ORDER BY TOTAL_SALES DESC

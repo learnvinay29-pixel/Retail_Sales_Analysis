@@ -1,0 +1,6 @@
+SELECT 
+	Category,
+	ROUND(SUM(Profit),2) TOTAL_PROFIT
+FROM silver.Orders
+GROUP BY Category
+ORDER BY TOTAL_PROFIT DESC

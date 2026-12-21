@@ -1,0 +1,6 @@
+SELECT 
+	Category,
+	ROUND(SUM(Sales),2) TOTAL_SALES
+FROM silver.Orders
+GROUP BY Category
+ORDER BY TOTAL_SALES DESC

@@ -1,0 +1,3 @@
+SELECT 
+	COUNT(*) TOTAL_RECORDS
+FROM silver.Orders

@@ -1,0 +1,4 @@
+SELECT 
+	SUM(Sales) TOTAL_SALES,
+	SUM(Profit) TOTAL_PROFIT
+FROM silver.Orders

@@ -1,0 +1,11 @@
+SELECT 
+	YEAR(Order_Date) SALES_YEAR,
+	MONTH(Order_Date) SALES_MONTH,
+	ROUND(SUM(Sales),2) MONTHLY_SALES
+FROM silver.Orders
+GROUP BY 
+YEAR(Order_Date),
+MONTH(Order_Date) 
+ORDER BY 
+SALES_YEAR,
+SALES_MONTH

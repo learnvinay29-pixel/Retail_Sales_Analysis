@@ -1,0 +1,6 @@
+SELECT 
+	Region,
+	ROUND(SUM(Sales),2) TOTAL_SALES
+FROM silver.Orders
+GROUP BY Region
+ORDER BY TOTAL_SALES DESC
